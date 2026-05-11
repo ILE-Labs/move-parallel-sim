@@ -1,0 +1,48 @@
+---
+compiled_package_info:
+  package_name: MoveSimTest
+  address_alias_instantiation: {}
+  source_digest: BB9E96C55425ACEC1629DA968922E9BB447BCE63DE941FF491D6CF2055632DA2
+  build_flags:
+    dev_mode: true
+    test_mode: true
+    override_std: ~
+    generate_docs: false
+    generate_abis: false
+    generate_move_model: true
+    full_model_generation: true
+    install_dir: ~
+    force_recompilation: false
+    additional_named_addresses: {}
+    fetch_deps_only: false
+    skip_fetch_latest_git_deps: false
+    compiler_config:
+      bytecode_version: 9
+      known_attributes:
+        - bytecode_instruction
+        - deprecated
+        - event
+        - expected_failure
+        - "fmt::skip"
+        - legacy_entry_fun
+        - "lint::allow_unsafe_randomness"
+        - "lint::skip"
+        - module_lock
+        - "mutation::skip"
+        - native_interface
+        - persistent
+        - randomness
+        - resource_group
+        - resource_group_member
+        - test
+        - test_only
+        - verify_only
+        - view
+      skip_attribute_checks: false
+      compiler_version: V2_0
+      language_version: "2.3"
+      experiments:
+        - optimize=on
+      print_errors: true
+dependencies: []
+bytecode_deps: []
