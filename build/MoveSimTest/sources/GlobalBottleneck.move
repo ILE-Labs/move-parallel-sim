@@ -14,12 +14,12 @@ module 0x42::GlobalBottleneck {
     /// This looks fine to a junior dev, but it's a parallel nightmare.
     public entry fun deposit(addr: address, amount: u64) acquires ProtocolStats, UserBalance {
         
-        // 1. Update User Balance (Safe if users are different)
+        // Update User Balance (Safe if users are different)
         // (Assuming the balance resource was created during account initialization)
         let balance = borrow_global_mut<UserBalance>(addr);
         balance.amount = balance.amount + amount;
 
-        // 2. Update Global Stats (The Bottleneck)
+        // Update Global Stats (The Bottleneck)
         // Every single 'deposit' call across the entire network 
         // must wait in line to touch this one resource.
         let stats = borrow_global_mut<ProtocolStats>(@0x42);

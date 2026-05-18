@@ -8,7 +8,7 @@ struct MovetestCli {
     #[arg(default_value = "..")]
     path: String,
 
-    /// THE NEW FLAG: Run Block-STM parallel conflict simulation
+    /// FLAG: Run Block-STM parallel conflict simulation
     #[arg(long)]
     parallel_sim: bool,
 }

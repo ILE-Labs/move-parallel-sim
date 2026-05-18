@@ -64,7 +64,7 @@ impl ParallelSimulator for Simulator {
 
 // --- Internal Helper for the CLI and movetest-toolkit ---
 
-/// A convenience function for external tools (like movetest-toolkit) 
+/// A convenience function for external tools 
 /// to run the simulation directly in-memory without calling the CLI.
 pub fn run_simulation(tx_patterns: Vec<String>, _module_patterns: Vec<String>) -> anyhow::Result<ConflictReport> {
     let mut artifacts = Vec::new();
